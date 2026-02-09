@@ -1,0 +1,6 @@
+
+{
+  "name": "USDC 发行量日报",
+  "description": "一个精密的工作面板，利用 Gemini 联网功能提供 USDC 流通量、铸造/销毁活动及市场趋势的每日报告。",
+  "requestFramePermissions": []
+}
